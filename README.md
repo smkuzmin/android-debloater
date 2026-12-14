@@ -1,7 +1,7 @@
 
 Представляю две программы для избавления от предустановленного мусора на устройствах Android.
 
-![]("Android Debloater.png") ![]("Android TV Debloater.png")
+![](android-debloater.png) ![](android-tv-debloater.png)
 
 Программы проверены на:
 
